@@ -1,16 +1,20 @@
-RTA-79 Proof Counterexample: License
+RTA-79 Proof Counterexample: Source-Available License
 
 Copyright (c) 2026 Moses Rahnama / Mina Analytics
-All rights reserved, except for the uses stated below.
+All rights reserved. This is not an open-source license.
 
-1. RESEARCH, TEACHING AND VERIFICATION
+1. ACADEMIC USE: FREE
 
-Any person and any academic institution may read, run, check, copy and
-modify the files in this repository for research, for teaching and for
-the verification of the proof. This use is free of charge.
+"Academic Use" means noncommercial research, teaching and study, by an
+individual or by an academic institution. It includes the verification
+and reproduction of the results, peer review, course material and
+scholarly publication. Commercial Use is never Academic Use, also if an
+academic institution takes part in it.
 
-Each copy keeps this license and the copyright notice. Each publication
-that uses the files cites the paper and this repository:
+The files in this repository may be used, reproduced and modified for
+Academic Use free of charge. Each copy keeps this license and the
+copyright notice. Each publication that uses the files cites the paper
+and this repository:
 
     Rahnama, M. "A Counterexample to Lemma 64 of the Kahrs and Smith
       Proof for RTA-79." arXiv:2611.37976
@@ -18,10 +22,10 @@ that uses the files cites the paper and this repository:
 
     https://github.com/MosesRahnama/RTA-79-Proof-Counterexample
 
-2. COMMERCIAL USE
+2. COMMERCIAL USE: PAID LICENSE REQUIRED
 
-Commercial use requires prior written permission from Moses Rahnama.
-A request goes to this address before the use begins:
+Commercial use requires a separate, written, paid license from Mina
+Analytics before the use begins. Contact:
 
     info@minaanalytics.com
 

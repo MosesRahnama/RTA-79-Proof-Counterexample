@@ -155,7 +155,7 @@ The end of the file runs `#check` and `#print axioms` on all 69 public declarati
 
 ## License
 
-Research, teaching and verification are free, with citation. **Commercial use requires written permission from Moses Rahnama:** [info@minaanalytics.com](mailto:info@minaanalytics.com). Terms: [`LICENSE`](LICENSE). Copyright (c) 2026 Moses Rahnama / Mina Analytics.
+**Commercial use requires a paid license. Academic use is free.** Contact: [info@minaanalytics.com](mailto:info@minaanalytics.com). Terms: [`LICENSE`](LICENSE). Copyright (c) 2026 Moses Rahnama / Mina Analytics.
 
 ## Citation
 
