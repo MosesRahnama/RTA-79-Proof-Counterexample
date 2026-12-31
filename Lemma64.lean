@@ -8,7 +8,7 @@ Source correspondence and the proof graph are in README.md.
 Only Lean's bundled core is imported. 
 
 Copyright (c) 2026 Moses Rahnama / Mina Analytics.
-Licensed under the Apache License, Version 2.0; see the file LICENSE.
+Free for research, teaching and verification; commercial use requires written permission. See the file LICENSE.
 -/
 
 set_option autoImplicit false

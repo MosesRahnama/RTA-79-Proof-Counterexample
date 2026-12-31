@@ -155,7 +155,7 @@ The end of the file runs `#check` and `#print axioms` on all 69 public declarati
 
 ## License
 
-Apache License 2.0: [`LICENSE`](LICENSE). Copyright (c) 2026 Moses Rahnama / Mina Analytics.
+Research, teaching and verification are free, with citation. **Commercial use requires written permission from Moses Rahnama:** [info@minaanalytics.com](mailto:info@minaanalytics.com). Terms: [`LICENSE`](LICENSE). Copyright (c) 2026 Moses Rahnama / Mina Analytics.
 
 ## Citation
 
